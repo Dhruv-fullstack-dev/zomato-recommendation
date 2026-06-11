@@ -1,7 +1,16 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npx create-next-app@latest . --typescript --eslint --tailwind --src-dir --app --no-turbopack --import-alias \"@/*\" --yes)"
+      "Bash(npx create-next-app@latest . --typescript --eslint --tailwind --src-dir --app --no-turbopack --import-alias \"@/*\" --yes)",
+      "Bash(node --version && which node && ls ~/.nvm/versions/node 2>/dev/null || echo \"nvm not found\")",
+      "Read(//Users/dhruvgupta/.nvm/versions/node/**)",
+      "Bash(node -e \"const m = require\\('eslint-plugin-import'\\); console.log\\('keys:', Object.keys\\(m\\).slice\\(0,10\\)\\); console.log\\('flatConfigs:', Object.keys\\(m.flatConfigs ?? {}\\)\\)\")",
+      "Bash(curl -s http://localhost:3000/api/health)",
+      "Bash(nvm use *)",
+      "Bash(npm run *)",
+      "Bash(npm install *)",
+      "Bash(command -v nvm)",
+      "Bash(nvm ls *)"
     ]
   }
 }

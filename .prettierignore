@@ -1,0 +1,20 @@
+# Build outputs
+.next
+out
+build
+dist
+coverage
+
+# Dependencies
+node_modules
+
+# Generated files
+next-env.d.ts
+*.lock
+package-lock.json
+
+# Environment files (may contain sensitive data)
+.env*
+
+# Public assets
+public

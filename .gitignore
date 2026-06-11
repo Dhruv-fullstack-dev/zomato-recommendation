@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# dataset ingestion — raw data (large files) and processed outputs
+/data/raw/*.csv
+/data/raw/*.json
+/data/processed/*.json
+/data/reports/*.json
+/data/reports/*.md
+# keep directory stubs tracked
+!/data/raw/.gitkeep
+!/data/processed/.gitkeep
+!/data/reports/.gitkeep
